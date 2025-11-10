@@ -4,10 +4,10 @@
   "type": "module",
   "scripts": {
     "astro": "astro",
-    "build": "astro check && astro build",
-    "dev": "astro dev",
+    "build": "node init && astro check && astro build",
+    "dev": "node init && astro dev",
     "preview": "astro preview",
-    "start": "astro dev"
+    "start": "node init && astro dev"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",

@@ -4,11 +4,11 @@
   "type": "module",
   "scripts": {
     "astro": "astro",
-    "build": "npm run generate-llm-files && astro check && astro build",
-    "dev": "astro dev",
+    "build": "node init && npm run generate-llm-files && astro check && astro build",
+    "dev": "node init && astro dev",
     "generate-llm-files": "node ./scripts/generate-llm-files.mjs",
     "preview": "astro preview",
-    "start": "astro dev"
+    "start": "node init && astro dev"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",
